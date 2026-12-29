@@ -1,0 +1,10 @@
+# Editor / IDE settings
+.vscode/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Crash logs
+hs_err_pid*.log
